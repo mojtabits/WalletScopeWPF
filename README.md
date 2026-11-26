@@ -1,6 +1,10 @@
 # WalletScope — Local PC Crypto Wallet Inventory Analyzer (C# WPF)
 
+[![Build Single-File Windows Release](https://github.com/mojtabits/WalletScopeWPF/actions/workflows/release-single-file.yml/badge.svg)](https://github.com/mojtabits/WalletScopeWPF/actions/workflows/release-single-file.yml)
+
 A lightweight, read-only Windows desktop inventory utility built with **C#**, **WPF**, and **modern .NET (`net8.0-windows`)** with single-file self-contained publishing support.
+
+![WalletScope WPF Dashboard Overview](docs/walletscope_overview.png)
 
 ## Strict Non-Sensitive Privacy Boundary
 
